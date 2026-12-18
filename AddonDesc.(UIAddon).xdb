@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UIAddon>
+    <Name>Test</Name>
+    <userAddonInfo>
+        <author>Alfa-ao</author>
+        <version>0.0.1</version>
+        <apiVersion>18000000</apiVersion>
+        <useCommonScripts>true</useCommonScripts>
+    </userAddonInfo>
+    <ScriptFileRefs>
+        <Item href="Packages/Alfa-ao/Debug/var_dump.lua" />
+    </ScriptFileRefs>
+</UIAddon>

@@ -1,0 +1,20 @@
+{
+    "version": "v2",
+    "packages": [
+        {
+            "version": "v1.5.3.1",
+            "name": "Debug",
+            "type": "Library",
+            "execute": {
+                "unpack": [
+                    "var_dump.lua"
+                ]
+            },
+            "ScriptFileRefs": {
+                "var_dump.lua": 21
+            },
+            "tag": "Alfa-ao/var_dump",
+            "sha": "55e0bae8a8c2f6a5910b9f10d167f827dab1eacb"
+        }
+    ]
+}

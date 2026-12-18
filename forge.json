@@ -1,0 +1,22 @@
+{
+    "version": "v2",
+    "userAddonInfo": {
+        "version": "0.0.1",
+        "author": "Alfa-ao"
+    },
+    "name": "Test",
+    "type": "Addon",
+    "license": "MIT",
+    "require": {
+        "api": "18.0.00.30",
+        "useCommonScripts": true,
+        "Alfa-ao/var_dump": "v1.5.3.1"
+    },
+    "ScriptFileRefs": {},
+    "ForgeAddons": {
+        "downloads": [
+            "AddonDesc.(UIAddon).xdb",
+            "forge.json"
+        ]
+    }
+}
