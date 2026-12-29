@@ -8,5 +8,6 @@
         <useCommonScripts>true</useCommonScripts>
     </userAddonInfo>
     <ScriptFileRefs>
+		<Item href="Scripts/main.lua" />
     </ScriptFileRefs>
 </UIAddon>
